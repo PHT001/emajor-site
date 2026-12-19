@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { COMPANY, CONTACT, SITE } from "@/lib/constants";
+import { Audience } from "@/components/Audience";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -186,6 +187,7 @@ export default function RootLayout({
     >
       <body className="bg-white antialiased">
         {children}
+        <Audience />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
